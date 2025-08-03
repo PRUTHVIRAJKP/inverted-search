@@ -1,0 +1,7 @@
+#0;am;1;1;file1.txt;#
+#5;fine;1;1;file1.txt;#
+#7;hello;2;2;file1.txt;1;file2.txt;#
+#7;Hello;2;1;file1.txt;1;file2.txt;#
+#8;i;1;1;file1.txt;#
+#22;where;2;1;file1.txt;1;file2.txt;#
+#26;1234;1;1;file1.txt;#
